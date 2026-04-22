@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Codex Cowork Browser Connector</title>
+    <link rel="stylesheet" href="sidepanel.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="header">
+        <div>
+          <p class="eyebrow">Codex Cowork</p>
+          <h1>Browser connector</h1>
+        </div>
+        <button id="refreshButton" class="ghost">Refresh</button>
+      </header>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Execution mode</h2>
+          <span id="permissionBadge" class="badge">Ask</span>
+        </div>
+        <p class="muted">Ask mode returns approval requests for mutating browser actions. Skip mode lets Codex Cowork run background browser tasks without interrupting you.</p>
+        <div class="toggle-row">
+          <button id="askModeButton" class="mode active">Ask</button>
+          <button id="skipModeButton" class="mode">Skip</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Automation tabs</h2>
+          <span id="groupBadge" class="badge subtle">No group</span>
+        </div>
+        <div class="form-row">
+          <input id="urlInput" type="url" placeholder="https://www.linkedin.com/">
+          <button id="openTabButton" class="primary">Open hidden tab</button>
+        </div>
+        <label class="checkbox">
+          <input id="nativeHostToggle" type="checkbox" checked>
+          <span>Forward state to the native Codex Cowork bridge</span>
+        </label>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Current tabs</h2>
+          <span id="tabCountBadge" class="badge subtle">0</span>
+        </div>
+        <div id="tabList" class="list empty">No browser state loaded yet.</div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Native bridge</h2>
+        </div>
+        <p id="nativeStatus" class="muted">The side panel will report browser state to the desktop app once a native host is installed.</p>
+      </section>
+    </main>
+    <script type="module" src="sidepanel.js"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "com.openai.codex.cowork",
+  "description": "Native messaging bridge for Codex Cowork browser automation",
+  "path": "__CODEX_COWORK_BRIDGE_PATH__",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://__CHROME_EXTENSION_ID__/"
+  ]
+}

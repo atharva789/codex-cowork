@@ -1,0 +1,8 @@
+.build/
+.build-app-assets/
+.swift-cache/
+.tmp-home/
+dist/
+DerivedData/
+*.xcuserstate
+.DS_Store
